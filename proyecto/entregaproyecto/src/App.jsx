@@ -2,31 +2,32 @@ import { Route, Routes } from "react-router-dom";
 import "./App.css";
 import { Header } from "./components/Header/Header";
 import { Footer } from "./components/Footer/Footer";
-import {ItemListContainer} from "./components/ItemListContainer/ItemListContainer";
+import { ItemListContainer } from "./components/ItemListContainer/ItemListContainer";
 import { ItemDetailContainer } from "./components/ItemDetailContainer/ItemDetailContainer";
 import { CartProvider } from "./context/CartContext";
-
+import { ProductFormContainer } from "./components/adminComponents/ProductForm/ProductFormContainer";
+import { ProductSuccess } from "./components/adminComponents/ProductSuccess";
 
 function App() {
   return (
     <>
-    <CartProvider>
-      <Header />
-      <main>
-        <Routes>
-          <Route path="/" element={<ItemListContainer/>} />
-          <Route path="/cart" element ={<h1>carrito</h1>}/>
-          <Route path="/product/:id" element={<ItemDetailContainer />} />
-        </Routes>
-      </main>
-      <Footer/>  
-    </CartProvider>
-    
+      <CartProvider>
+        <Header />
+        <main>
+          <Routes>
+            <Route path="/" element={<ItemListContainer />} />
+            <Route path="/cart" element={<h1>carrito</h1>} />
+            <Route path="/product/:id" element={<ItemDetailContainer />} />
+
+            {/* Admin (por ahora sin login) */}
+            <Route path="/admin/products/new" element={<ProductFormContainer />} />
+            <Route path="/admin/products/success/:id" element={<ProductSuccess />} />
+          </Routes>
+        </main>
+        <Footer />
+      </CartProvider>
     </>
   );
 }
+
 export default App;
-
-
-
-

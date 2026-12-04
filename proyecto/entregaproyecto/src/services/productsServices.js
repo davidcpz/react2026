@@ -1,4 +1,5 @@
 import {
+    addDoc,
     collection,
     doc,
     getDoc,
@@ -17,7 +18,7 @@ const productsRef = collection(db, "products");
 
 export const getProducts = async () => {
     try {
-        const Snapshot = await getDocs(productsRef);
+        const snapshot = await getDocs(productsRef);
 
         const productsFormat= snapshot.docs.map((doc) => {
             return { id: doc.id, ...doc.data() };
@@ -37,9 +38,9 @@ export const getProductById = async (id) => {
     try {
         const productRef = doc(productsRef, id);
 
-        const snapshop = await getDoc(productRef);
+        const snapshot = await getDoc(productRef);
 
-        if (!snapshop.exists()) {
+        if (snapshot.exists()) {
             const product = {id: snapshot.id, ...snapshot.data()};
             return product;
         } else {
