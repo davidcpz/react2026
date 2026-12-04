@@ -1,4 +1,4 @@
-const IMGBB_API_KEY = "PENDIENTE";//reemplazar por apikey mia
+const IMGBB_API_KEY = "4bbe30ed1dd766cff304c9fb9b147909";//reemplazar por apikey mia
 const ENDPOINT = 'https://api.imgbb.com/1/upload';
 
 export const uploadImage = async (File) => {
