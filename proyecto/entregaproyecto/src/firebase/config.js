@@ -3,7 +3,7 @@ import { getFirestore } from "firebase/firestore";
 import { getAuth } from "firebase/auth";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyC8wtcMx0_2CiSo2r0wh_nNOL8YEwG8u9Q",
+  apiKey: "AIzaSyC8wtcMx0_2CiSo2rOwh_nNOL8YEwG8u9Q",
   authDomain: "react2026-f5a21.firebaseapp.com",
   projectId: "react2026-f5a21",
   storageBucket: "react2026-f5a21.firebasestorage.app",

@@ -1,14 +1,14 @@
 import { useCart } from "../../context/CartContext";
-import { CartItem } from "./CartItem";
+import { Item } from "../Item/Item";
 
-export const CartList = () => {
-  const { cart } = useCart();
+export const CartItem = ({ item }) => {
+  const { removeItem } = useCart();
 
   return (
-    <div className="cart-items-container">
-      {cart.map((element) => (
-        <CartItem item={element} key={element.id} />
-      ))}
-    </div>
+    <Item {...item}>
+      <button className="btn-delete" onClick={() => removeItem(item.id)}>
+        Eliminar
+      </button>
+    </Item>
   );
 };
