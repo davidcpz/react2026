@@ -1,6 +1,6 @@
 import "./ItemDetail.css";
 import { Item } from "../Item/Item";
-import { useCart } from "../context/CartContext";
+import { useCart } from "../../context/CartContext";
 
 
 export const ItemDetail = ({ item }) => {

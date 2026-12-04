@@ -4,8 +4,7 @@ import { Header } from "./components/Header/Header";
 import { Footer } from "./components/Footer/Footer";
 import {ItemListContainer} from "./components/ItemListContainer/ItemListContainer";
 import { ItemDetailContainer } from "./components/ItemDetailContainer/ItemDetailContainer";
-import { CartProvider } from "./components/context/CartContext";
-
+import { CartProvider } from "./context/CartContext";
 
 
 function App() {
