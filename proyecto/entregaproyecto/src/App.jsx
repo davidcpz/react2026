@@ -7,6 +7,7 @@ import { ItemDetailContainer } from "./components/ItemDetailContainer/ItemDetail
 import { CartProvider } from "./context/CartContext";
 import { ProductFormContainer } from "./components/adminComponents/ProductForm/ProductFormContainer";
 import { ProductSuccess } from "./components/adminComponents/ProductSuccess";
+import { CartView } from "./components/Cart/CartView";
 
 function App() {
   return (
@@ -16,7 +17,7 @@ function App() {
         <main>
           <Routes>
             <Route path="/" element={<ItemListContainer />} />
-            <Route path="/cart" element={<h1>carrito</h1>} />
+            <Route path="/cart" element={<CartView />} />
             <Route path="/product/:id" element={<ItemDetailContainer />} />
 
             {/* Admin (por ahora sin login) */}
